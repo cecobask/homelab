@@ -1,13 +1,13 @@
 apiVersion: source.toolkit.fluxcd.io/v1
 kind: OCIRepository
 metadata:
-  name: grafana
-  namespace: grafana
+  name: kube-prometheus-stack
+  namespace: o11y
 spec:
   interval: 24h
   layerSelector:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
-  url: oci://ghcr.io/grafana-community/helm-charts/grafana
+  url: oci://ghcr.io/prometheus-community/charts/kube-prometheus-stack
   ref:
-    tag: 14.4.1
+    tag: 93.3.0 # also update in kubernetes/infra/crds/kustomization.yaml

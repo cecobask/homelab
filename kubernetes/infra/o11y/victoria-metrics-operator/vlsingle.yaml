@@ -2,7 +2,7 @@ apiVersion: operator.victoriametrics.com/v1
 kind: VLSingle
 metadata:
   name: victoria-logs
-  namespace: victoria-metrics
+  namespace: o11y
 spec:
   componentVersion: v1.52.0
   disableSelfServiceScrape: true
@@ -27,7 +27,7 @@ apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
   name: victoria-logs
-  namespace: victoria-metrics
+  namespace: o11y
 spec:
   hostnames:
   - logs.cecobask.com

@@ -2,7 +2,7 @@ apiVersion: monitoring.coreos.com/v1
 kind: PrometheusRule
 metadata:
   name: alerts
-  namespace: prometheus
+  namespace: o11y
   labels:
     release: prometheus
 spec:

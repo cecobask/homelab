@@ -7,8 +7,8 @@ MIXINS_TAG=version-1.5.6
 MIXINS_OUTPUT_DIR=mixins-output
 DASHBOARDS_DIR="$MIXINS_OUTPUT_DIR/dashboards"
 REPO_ROOT="$(git rev-parse --show-toplevel)"
-GRAFANA_DIR="$REPO_ROOT/kubernetes/infra/apps/grafana"
-PROMETHEUS_DIR="$REPO_ROOT/kubernetes/infra/apps/prometheus"
+GRAFANA_DIR="$REPO_ROOT/kubernetes/infra/o11y/grafana"
+PROMETHEUS_DIR="$REPO_ROOT/kubernetes/infra/o11y/prometheus"
 
 jb install "github.com/kubernetes-monitoring/kubernetes-mixin@$MIXINS_TAG"
 mkdir -p "$DASHBOARDS_DIR"

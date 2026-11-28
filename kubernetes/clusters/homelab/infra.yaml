@@ -33,6 +33,24 @@ spec:
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
 metadata:
+  name: infra-o11y
+  namespace: flux-system
+spec:
+  deletionPolicy: WaitForTermination
+  dependsOn:
+  - name: infra-core
+    namespace: flux-system
+  interval: 10m
+  path: kubernetes/infra/o11y
+  prune: true
+  sourceRef:
+    kind: GitRepository
+    name: flux-system
+  wait: true
+---
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
   name: infra-apps
   namespace: flux-system
 spec:
