@@ -9,7 +9,7 @@ terraform {
   required_providers {
     flux = {
       source  = "fluxcd/flux"
-      version = "1.10.0"
+      version = "1.10.2"
     }
     github = {
       source  = "integrations/github"
