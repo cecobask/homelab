@@ -43,11 +43,7 @@ spec:
       daemon:
         enabled: false
     crds:
+      installOtel: false
       installPrometheus: false
     opentelemetry-operator:
-      admissionWebhooks:
-        certManager:
-          issuerRef:
-            name: internal-ca
-            kind: ClusterIssuer
-      fullnameOverride: opentelemetry-operator
+      enabled: false

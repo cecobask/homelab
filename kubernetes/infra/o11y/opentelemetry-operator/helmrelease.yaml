@@ -1,0 +1,19 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: opentelemetry-operator
+  namespace: o11y
+spec:
+  chartRef:
+    kind: OCIRepository
+    name: opentelemetry-operator
+  interval: 1h
+  values:
+    admissionWebhooks:
+      certManager:
+        issuerRef:
+          name: internal-ca
+          kind: ClusterIssuer
+    crds:
+      create: false
+    fullnameOverride: opentelemetry-operator
