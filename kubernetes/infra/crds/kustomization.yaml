@@ -8,5 +8,6 @@ resources:
 - https://github.com/prometheus-operator/prometheus-operator/releases/download/v0.95.2/stripped-down-crds.yaml
 - https://github.com/VictoriaMetrics/operator/releases/download/v0.76.0/crd.yaml
 - https://raw.githubusercontent.com/external-secrets/external-secrets/refs/tags/v2.15.0/deploy/crds/bundle.yaml
+- https://raw.githubusercontent.com/open-telemetry/opentelemetry-operator/refs/tags/v0.165.0/config/crd/bases/opentelemetry.io_instrumentations.yaml
 - https://raw.githubusercontent.com/open-telemetry/opentelemetry-operator/refs/tags/v0.165.0/config/crd/bases/opentelemetry.io_opentelemetrycollectors.yaml
 - https://raw.githubusercontent.com/open-telemetry/opentelemetry-operator/refs/tags/v0.165.0/config/crd/bases/opentelemetry.io_targetallocators.yaml
