@@ -7,7 +7,7 @@ cluster = {
 }
 
 image = {
-  version      = "v1.14.0"
+  version      = "v1.14.8"
   platform     = "nocloud"
   architecture = "amd64"
   extensions = [
