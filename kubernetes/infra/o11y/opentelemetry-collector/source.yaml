@@ -1,7 +1,7 @@
 apiVersion: source.toolkit.fluxcd.io/v1
 kind: OCIRepository
 metadata:
-  name: opentelemetry
+  name: opentelemetry-kube-stack
   namespace: o11y
 spec:
   interval: 24h
