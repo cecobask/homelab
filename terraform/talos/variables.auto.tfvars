@@ -1,7 +1,7 @@
 cluster = {
   name               = "homelab"
   bootstrap_node     = "talos-ctrl-01"
-  kubernetes_version = "v1.37.0"
+  kubernetes_version = "v1.37.4"
   gateway            = "192.168.40.1"
   vip                = "192.168.40.2"
 }
