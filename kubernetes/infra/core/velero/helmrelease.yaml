@@ -9,8 +9,8 @@ spec:
       chart: velero
       sourceRef:
         kind: HelmRepository
-        name: vmware-tanzu
-      version: 12.2.5
+        name: velero
+      version: 12.2.6
   dependsOn:
   - name: csi-proxmox
     namespace: csi-proxmox
